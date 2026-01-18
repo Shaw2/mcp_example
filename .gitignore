@@ -1,0 +1,32 @@
+# 가상환경
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 로그 및 데이터
+*/logs/*.log
+mcp_servers.log
+*/data/*.json
+*/data/faiss_index/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 의존성
+*.egg-info/
+dist/
+build/
